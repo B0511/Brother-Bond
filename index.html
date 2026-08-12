@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For RUSHIII 💜</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4efff;
+    color: #30243f;
+    overflow-x: hidden;
+}
+
+/* ---------- SOFT BACKGROUND ---------- */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 10% 15%, rgba(190, 157, 222, 0.30), transparent 28%),
+        radial-gradient(circle at 90% 30%, rgba(218, 198, 238, 0.40), transparent 30%),
+        radial-gradient(circle at 50% 90%, rgba(198, 174, 226, 0.25), transparent 30%);
+    pointer-events: none;
+    z-index: -2;
+}
+
+/* ---------- FLOATING STARS ---------- */
+
+.sparkle {
+    position: fixed;
+    color: #a77bc7;
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: -1;
+    animation: float 7s ease-in-out infinite;
+}
+
+.sparkle:nth-child(1) {
+    top: 15%;
+    left: 8%;
+    font-size: 20px;
+}
+
+.sparkle:nth-child(2) {
+    top: 35%;
+    right: 10%;
+    font-size: 15px;
+    animation-delay: 2s;
+}
+
+.sparkle:nth-child(3) {
+    top: 70%;
+    left: 15%;
+    font-size: 18px;
+    animation-delay: 4s;
+}
+
+.sparkle:nth-child(4) {
+    top: 80%;
+    right: 15%;
+    font-size: 22px;
+    animation-delay: 1s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* ---------- NAVIGATION ---------- */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+
+    padding: 18px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(244, 239, 255, 0.82);
+    backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(110, 75, 150, 0.12);
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #5f4775;
+}
+
+nav a {
+    color: #6e5a80;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #8b62ad;
+}
+
+/* ---------- HERO ---------- */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 130px 20px 80px;
+
+    position: relative;
+}
+
+.hero-content {
+    max-width: 950px;
+}
+
+.small-title {
+    color: #9a72b5;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(65px, 13vw, 150px);
+    line-height: 0.85;
+
+    font-weight: 950;
+
+    letter-spacing: -7px;
+
+    background: linear-gradient(
+        135deg,
+        #4f3b5f,
+        #a77bc7
+    );
+
+    -webkit-background-clip: text;
+    color: transparent;
+
+    text-shadow: 0 15px 35px rgba(100, 70, 130, 0.12);
+}
+
+.hero h2 {
+    margin-top: 35px;
+
+    font-size: clamp(23px, 4vw, 38px);
+
+    font-weight: 700;
+
+    color: #5a4768;
+}
+
+.hero p {
+    max-width: 680px;
+
+    margin: 25px auto;
+
+    line-height: 1.9;
+
+    color: #786b86;
+
+    font-size: 17px;
+}
+
+.scroll-btn {
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 15px 30px;
+
+    border-radius: 50px;
+
+    background: rgba(255,255,255,0.7);
+
+    border: 1px solid rgba(135, 95, 165, 0.18);
+
+    color: #614a70;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    box-shadow:
+        0 10px 30px rgba(100,70,130,0.10);
+
+    transition: 0.3s;
+}
+
+.scroll-btn:hover {
+    transform: translateY(-5px);
+
+    background: #ffffff;
+
+    box-shadow:
+        0 15px 35px rgba(100,70,130,0.16);
+}
+
+/* ---------- SECTIONS ---------- */
+
+section {
+    padding: 120px 8%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section-label {
+    color: #9a72b5;
+
+    letter-spacing: 4px;
+
+    font-size: 12px;
+
+    text-transform: uppercase;
+
+    font-weight: 800;
+
+    margin-bottom: 15px;
+}
+
+.section-title {
+    font-size: clamp(38px, 6vw, 70px);
+
+    line-height: 1;
+
+    color: #3f304d;
+
+    margin-bottom: 30px;
+}
+
+.section-text {
+    color: #766981;
+
+    line-height: 1.9;
+
+    font-size: 17px;
+
+    max-width: 850px;
+}
+
+/* ---------- STORY ---------- */
+
+.story-box {
+    margin-top: 50px;
+
+    padding: 50px;
+
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.65);
+
+    border: 1px solid rgba(130, 90, 160, 0.12);
+
+    box-shadow:
+        0 20px 60px rgba(100,70,130,0.08);
+}
+
+.story-box p {
+    color: #6d6077;
+
+    line-height: 2;
+
+    font-size: 18px;
+}
+
+/* ---------- GRATITUDE CARDS ---------- */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+
+    gap: 22px;
+
+    margin-top: 50px;
+}
+
+.card {
+    padding: 35px 28px;
+
+    min-height: 220px;
+
+    border-radius: 28px;
+
+    background:
+        rgba(255,255,255,0.72);
+
+    border: 1px solid rgba(135,95,165,0.12);
+
+    cursor: pointer;
+
+    transition: 0.4s;
+
+    box-shadow:
+        0 15px 40px rgba(100,70,130,0.07);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+
+    border-color:
+        rgba(140,100,175,0.35);
+
+    box-shadow:
+        0 25px 60px rgba(100,70,130,0.14);
+}
+
+.card-icon {
+    font-size: 34px;
+
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+
+    font-size: 21px;
+
+    color: #4b3858;
+}
+
+.card p {
+    color: #7c6d86;
+
+    line-height: 1.7;
+}
+
+/* ---------- MEMORIES ---------- */
+
+.photo-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 28px;
+
+    margin-top: 50px;
+}
+
+.photo-card {
+    background: #ffffff;
+
+    padding: 12px 12px 22px;
+
+    border-radius: 20px;
+
+    transform: rotate(-1deg);
+
+    box-shadow:
+        0 15px 40px rgba(90,60,120,0.10);
+
+    transition: 0.4s;
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.photo-card:hover {
+    transform:
+        rotate(0deg)
+        translateY(-10px)
+        scale(1.02);
+}
+
+.photo-card img {
+    width: 100%;
+
+    height: 320px;
+
+    object-fit: cover;
+
+    border-radius: 14px;
+
+    background: #e8dcf5;
+}
+
+.photo-card p {
+    padding: 15px 5px 0;
+
+    color: #675874;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+/* ---------- QUOTE SECTION ---------- */
+
+.quote-section {
+    text-align: center;
+}
+
+.quote-box {
+    margin: 45px auto;
+
+    max-width: 850px;
+
+    padding: 65px 40px;
+
+    border-radius: 35px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.82),
+            rgba(238,225,249,0.65)
+        );
+
+    border: 1px solid rgba(135,95,165,0.15);
+
+    box-shadow:
+        0 25px 70px rgba(100,70,130,0.10);
+}
+
+#quote {
+    font-size:
+        clamp(25px, 4vw, 43px);
+
+    line-height: 1.4;
+
+    font-weight: 800;
+
+    color: #4a3857;
+}
+
+button {
+    margin-top: 35px;
+
+    border: none;
+
+    padding: 16px 32px;
+
+    border-radius: 50px;
+
+    background: #b99ad7;
+
+    color: #30243f;
+
+    font-weight: 900;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 12px 30px rgba(125,86,155,0.18);
+}
+
+button:hover {
+    transform:
+        translateY(-4px)
+        scale(1.03);
+
+    background: #aa87cd;
+}
+
+/* ---------- IMPORTANT MESSAGE ---------- */
+
+.message {
+    margin-top: 40px;
+
+    padding: 45px;
+
+    border-left:
+        4px solid #aa82c9;
+
+    background:
+        rgba(255,255,255,0.55);
+
+    border-radius: 0 25px 25px 0;
+
+    box-shadow:
+        0 15px 40px rgba(100,70,130,0.06);
+}
+
+.message p {
+    font-size: 19px;
+
+    line-height: 2;
+
+    color: #675875;
+
+    margin-bottom: 18px;
+}
+
+/* ---------- FINAL LETTER ---------- */
+
+.final-letter {
+    background:
+        rgba(255,255,255,0.68);
+
+    border:
+        1px solid rgba(135,95,165,0.12);
+
+    border-radius: 35px;
+
+    padding: 65px;
+
+    box-shadow:
+        0 25px 70px rgba(100,70,130,0.09);
+}
+
+.final-letter p {
+    color: #675875;
+
+    line-height: 2;
+
+    font-size: 18px;
+
+    margin-bottom: 25px;
+}
+
+.signature {
+    margin-top: 50px;
+
+    font-size: 23px;
+
+    font-weight: 900;
+
+    color: #76518f;
+}
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    text-align: center;
+
+    padding: 110px 20px;
+
+    color: #8a7b94;
+}
+
+footer strong {
+    display: block;
+
+    color: #584266;
+
+    font-size: 23px;
+
+    margin-bottom: 15px;
+}
+
+/* ---------- REVEAL ANIMATION ---------- */
+
+.reveal {
+    opacity: 0;
+
+    transform:
+        translateY(45px);
+
+    transition:
+        opacity 0.9s ease,
+        transform 0.9s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+
+    transform:
+        translateY(0);
+}
+
+/* ---------- MOBILE ---------- */
+
+@media(max-width:700px) {
+
+    nav {
+        padding: 15px 5%;
+    }
+
+    nav a {
+        display: none;
+    }
+
+    section {
+        padding: 90px 6%;
+    }
+
+    .hero {
+        padding-top: 120px;
+    }
+
+    .hero h1 {
+        letter-spacing: -4px;
+    }
+
+    .story-box,
+    .final-letter {
+        padding: 30px 23px;
+    }
+
+    .photo-card img {
+        height: 280px;
+    }
+
+    .message {
+        padding: 30px 23px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+<!-- FLOATING DETAILS -->
+
+<div class="sparkle">✦</div>
+<div class="sparkle">✧</div>
+<div class="sparkle">✦</div>
+<div class="sparkle">✧</div>
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <div class="logo">
+        FOR RUSHIII 💜
+    </div>
+
+    <div>
+        <a href="#story">Story</a>
+        <a href="#gratitude">Gratitude</a>
+        <a href="#memories">Memories</a>
+        <a href="#letter">Letter</a>
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            A little corner of the internet, made for RUSHIII
+        </div>
+
+        <h1>RUSHIII.</h1>
+
+        <h2>
+            My brother, by bond. 💜
+        </h2>
+
+        <p>
+            Some people enter your life as strangers,
+            become friends, and somehow end up feeling
+            like family.
+        </p>
+
+        <a class="scroll-btn" href="#story">
+            Start the journey ↓
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- STORY -->
+
+<section id="story" class="reveal">
+
+    <div class="section-label">
+        01 / OUR STORY
+    </div>
+
+    <h2 class="section-title">
+        How someone became family.
+    </h2>
+
+    <div class="story-box">
+
+        <p>
+            We may not share the same surname.
+            We may not share the same family tree.
+            But somewhere along the way, you became
+            one of those people whose presence simply
+            feels familiar.
+        </p>
+
+        <br>
+
+        <p>
+            And that's what makes this bond so special.
+            It wasn't something that was decided for us.
+            It simply happened through conversations,
+            jokes, memories, arguments, support,
+            and countless ordinary moments.
+        </p>
+
+        <br>
+
+        <p>
+            I don't know exactly when "someone I know"
+            became "my brother", but I'm genuinely
+            grateful that it happened.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- GRATITUDE -->
+
+<section id="gratitude" class="reveal">
+
+    <div class="section-label">
+        02 / THANK YOU
+    </div>
+
+    <h2 class="section-title">
+        Things I'm grateful for.
+    </h2>
+
+    <p class="section-text">
+        There are some things that deserve to be said
+        out loud instead of being left unsaid.
+    </p>
+
+
+    <div class="cards">
+
+
+        <div
+            class="card"
+            onclick="openMessage(
+            'Thank you for being someone I can count on. Even when you probably do not realize it, your presence makes things a little easier.'
+            )"
+        >
+
+            <div class="card-icon">
+                🛡️
+            </div>
+
+            <h3>
+                For having my back
+            </h3>
+
+            <p>
+                Some people don't need to say much.
+                Their presence is enough.
+            </p>
+
+        </div>
+
+
+        <div
+            class="card"
+            onclick="openMessage(
+            'Thank you for all the laughter. Some of my favorite memories are probably the ones where we were doing absolutely nothing important.'
+            )"
+        >
+
+            <div class="card-icon">
+                😂
+            </div>
+
+            <h3>
+                For the laughter
+            </h3>
+
+            <p>
+                Because life would definitely
+                be more boring without it.
+            </p>
+
+        </div>
+
+
+        <div
+            class="card"
+            onclick="openMessage(
+            'Thank you for being someone around whom I can simply be myself. That kind of comfort is rare, and I never want to take it for granted.'
+            )"
+        >
+
+            <div class="card-icon">
+                🫂
+            </div>
+
+            <h3>
+                For the comfort
+            </h3>
+
+            <p>
+                For making it feel okay to simply
+                be myself.
+            </p>
+
+        </div>
+
+
+        <div
+            class="card"
+            onclick="openMessage(
+            'Thank you for every little memory. The big moments are beautiful, but sometimes the smallest ones become the memories we keep forever.'
+            )"
+        >
+
+            <div class="card-icon">
+                ✨
+            </div>
+
+            <h3>
+                For the memories
+            </h3>
+
+            <p>
+                Every random moment became
+                part of the story.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MEMORIES -->
+
+<section id="memories" class="reveal">
+
+    <div class="section-label">
+        03 / OUR MEMORIES
+    </div>
+
+    <h2 class="section-title">
+        Little moments. Big memories.
+    </h2>
+
+    <p class="section-text">
+        Some memories deserve their own little
+        corner of the internet.
+    </p>
+
+
+    <div class="photo-grid">
+
+
+        <div class="photo-card">
+
+            <img
+    src="WhatsApp Image 2026-08-12 at 10.51.50 PM.jpeg"
+    alt="Memory 1"
+>
+
+            <p>
+                One of those days worth remembering. 💜
+            </p>
+
+        </div>
+
+
+        <div class="photo-card">
+
+            <img
+    src="WhatsApp Image 2026-08-12 at 10.51.51 PM (1).jpeg"
+    alt="Memory 2"
+>
+
+            <p>
+                Another memory I'll always keep.
+            </p>
+
+        </div>
+
+
+        <div class="photo-card">
+
+<img
+    src="WhatsApp Image 2026-08-12 at 10.51.50 PM (2).jpeg"
+    alt="Memory 3"
+>
+
+            <p>
+                Proof that ordinary days can become special.
+            </p>
+
+        </div>
+
+
+        <div class="photo-card">
+
+<img
+    src="123.jpeg"
+    alt="Memory 4"
+>
+
+            <p>
+                A moment that became a memory.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RANDOM NOTES -->
+
+<section class="quote-section reveal">
+
+    <div class="section-label">
+        04 / A LITTLE NOTE
+    </div>
+
+    <h2 class="section-title">
+        Need a reminder?
+    </h2>
+
+    <div class="quote-box">
+
+        <div id="quote">
+            Some bonds don't need a family tree.
+        </div>
+
+        <button onclick="newQuote()">
+            ✨ Click for a random note
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- YOU MATTER -->
+
+<section class="reveal">
+
+    <div class="section-label">
+        05 / REMEMBER THIS
+    </div>
+
+    <h2 class="section-title">
+        You matter more than you know.
+    </h2>
+
+
+    <div class="message">
+
+        <p>
+            You don't always have to do something
+            extraordinary to matter to someone.
+        </p>
+
+        <p>
+            Sometimes simply being there,
+            listening, laughing, checking in,
+            or sharing a completely random moment
+            is enough to make a difference.
+        </p>
+
+        <p>
+            So if you ever wonder whether your
+            presence makes a difference —
+            it does.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- IF YOU FORGET -->
+
+<section class="reveal">
+
+    <div class="section-label">
+        06 / IF YOU EVER FORGET
+    </div>
+
+    <h2 class="section-title">
+        Read this again.
+    </h2>
+
+
+    <div class="story-box">
+
+        <p>
+            I hope life gives you everything you're
+            working for.
+        </p>
+
+        <br>
+
+        <p>
+            I hope you keep believing in yourself
+            even on the days when things don't go
+            according to plan.
+        </p>
+
+        <br>
+
+        <p>
+            I hope you keep growing, learning,
+            laughing and becoming the person
+            you want to be.
+        </p>
+
+        <br>
+
+        <p>
+            And I hope you always remember that
+            there are people who are genuinely
+            grateful that you exist.
+        </p>
+
+        <br>
+
+        <p>
+            I'm one of them. 💜
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL LETTER -->
+
+<section id="letter" class="reveal">
+
+    <div class="section-label">
+        07 / A LETTER FOR YOU
+    </div>
+
+    <h2 class="section-title">
+        Dear RUSHIII,
+    </h2>
+
+
+    <div class="final-letter">
+
+        <p>
+            I don't say this enough, but I'm genuinely
+            grateful that life gave me a brother in a
+            way I never expected.
+        </p>
+
+
+        <p>
+            We may not share the same blood, but we've
+            shared laughs, memories, random conversations,
+            annoying moments, serious talks, and countless
+            little things that slowly turned into something
+            really meaningful.
+        </p>
+
+
+        <p>
+            You became someone whose presence I value,
+            someone whose happiness matters to me,
+            and someone I genuinely want to see doing
+            well in life.
+        </p>
+
+
+        <p>
+            Thank you for every memory.
+            Thank you for every laugh.
+            Thank you for every random conversation.
+            Thank you for every time you were there.
+            And thank you for simply being yourself.
+        </p>
+
+
+        <p>
+            I hope you know that no matter where life
+            takes us, the memories we've created will
+            always have a special place.
+        </p>
+
+
+        <p>
+            Keep growing.
+            Keep dreaming.
+            Keep becoming the person you're meant to be.
+        </p>
+
+
+        <p>
+            And whenever you forget how much you matter,
+            come back to this page.
+        </p>
+
+
+        <div class="signature">
+            Always grateful to call you my brother. 💜
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <strong>
+        Not by blood. By bond. By choice. By heart.
+    </strong>
+
+    Made with a lot of gratitude for RUSHIII 💜
+
+</footer>
+
+
+<script>
+
+/* ---------- RANDOM QUOTES ---------- */
+
+const quotes = [
+
+    "Some bonds don't need a family tree.",
+
+    "Family isn't always about who you're born with. Sometimes it's about who life lets you find.",
+
+    "Some people become important without even realizing how much they mean to you.",
+
+    "The best memories are often the ones we never planned.",
+
+    "Having someone you can count on is one of life's quiet blessings.",
+
+    "Years from now, I hope we still laugh about the same stupid things.",
+
+    "Some friendships grow into something that feels a lot more like family.",
+
+    "You became family somewhere between all the random conversations and unforgettable memories.",
+
+    "Life is better when you have someone who makes ordinary days memorable.",
+
+    "I'm genuinely grateful that our paths crossed.",
+
+    "Not every important person comes into your life through family. Some become family along the way.",
+
+    "Some of the best people in our lives are the ones we never expected to find.",
+
+    "Thank you for being a small part of so many moments that became big memories.",
+
+    "No matter how much time passes, some memories will always feel like home."
+
+];
+
+
+function newQuote() {
+
+    const random =
+        Math.floor(
+            Math.random() * quotes.length
+        );
+
+    document.getElementById("quote").innerText =
+        quotes[random];
+
+}
+
+
+/* ---------- CARD MESSAGE ---------- */
+
+function openMessage(message) {
+
+    alert(message);
+
+}
+
+
+/* ---------- SCROLL REVEAL ---------- */
+
+const reveals =
+    document.querySelectorAll(".reveal");
+
+
+function revealOnScroll() {
+
+    reveals.forEach(element => {
+
+        const windowHeight =
+            window.innerHeight;
+
+        const elementTop =
+            element.getBoundingClientRect().top;
+
+        if (
+            elementTop <
+            windowHeight - 100
+        ) {
+
+            element.classList.add("show");
+
+        }
+
+    });
+
+}
+
+
+window.addEventListener(
+    "scroll",
+    revealOnScroll
+);
+
+
+revealOnScroll();
+
+</script>
+
+</body>
+</html>
